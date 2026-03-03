@@ -1,0 +1,83 @@
+body {
+  margin: 10px;
+  padding: 0;
+}
+.App {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+.imageAndName {
+  display: flex;
+  gap: 20px;
+}
+.profileImage {
+  width:37.29px;
+  height: 37.29px;
+  border-radius: 18px;
+}
+.ulThings {
+  list-style-type: none;
+  color: #8987a1;
+  font-size: 16px;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home {
+  color: black;
+}
+.SingUpB {
+  background-color:#4E47FF;
+  width: 132px;
+  height: 48px;
+  border-radius:10px ;
+  color: white;
+  font-weight: 600;
+  font-size: 24px;
+  border: 0px;
+}
+.Singin {
+    color: #8987a1;
+    text-decoration: none;
+}
+.Sings {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.WelcomeText {
+  font-size: 65px;
+  font-family: monospace;
+  width: 600px;
+}
+.getButton {
+  background-color: rgb(24, 23, 23);
+  color: white;
+  border: 0px;
+  font-size: 30px;
+  height: 45px;
+  border-radius: 10px;
+  width: 200px;
+}
+.underThings {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;  
+  text-align: center;
+  margin-top: 200px;
+}
+.profileImage {
+  margin-top: 20px;
+}
+.home:hover, .About:hover, .HowitWorks:hover, .Server:hover   {
+  color: black;
+}
+.ulThings a {
+  text-decoration: none;
+  color: inherit;
+}
